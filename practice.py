@@ -17,27 +17,27 @@ for i in range(rows):
     row_sum=0
     for j in range(cols):
         row_sum+=matrix[i][j]
-    print( 'f' rows{i} : {row_sum} )
+    print(f'Row {i} : {row_sum}')
 
 
 print('\n Column wise Sum:')
 for i in range(cols):
     row_sum=0
-    for j in range(cols):
-        row_sum+=matrix[i][j]
-    print( 'f' column {i} : {row_sum})
+    for j in range(rows):
+        row_sum+=matrix[j][i]
+    print(f'Column {i} : {row_sum}')
 
 
 key=int(input('\n Enter Value to search:'))
-found=false
+found=False
 
 for i in range(rows):
     for j in range(cols):
         if matrix[i][j] == key:
-            print('Value {key} found at position')
-            found = true 
+            print(f'Value {key} found at position ({i}, {j})')
+            found = True 
 
 if not found:
-    print('value{key} is not found')           
+    print(f'value {key} is not found')           
             
 
